@@ -20,11 +20,7 @@
 
 ### 🧑‍💻 About me
 
-- 🧪 **SDET**: I write production code *and* the automated tests that keep it reliable
-- 🎓 Studying Information Technology at **HCMUS** (University of Science, VNU-HCM)
-- 🔭 Currently building **[Aquora](https://github.com/namdin05/Aquora)**, a classroom quiz platform, with test coverage from unit to E2E
-- 🤖 Focused on test automation, API testing and quality gates in CI/CD pipelines
-- 🌱 Learning performance testing and testing microservices on Kubernetes
+I'm an **SDET** studying Information Technology at **HCMUS** (University of Science, VNU-HCM). I like owning both sides of a product: building web apps with TypeScript, React/Next.js and NestJS, then writing the automated E2E and API tests, with quality checks running in CI/CD, that keep them reliable. Right now I'm building **[Aquora](https://github.com/namdin05/Aquora)**, a classroom quiz platform, while learning performance testing and how to test microservices on Kubernetes.
 
 ---
 
@@ -47,12 +43,6 @@ fast    contracts & data     user flows  every PR
 <p align="center">
   <img src="./assets/tech-stack.svg" width="100%" alt="Tech stack: Languages (TypeScript, JavaScript, Java, Python, C++, HTML, CSS), Frontend (React, Next.js, Tailwind CSS), Backend (Node.js, Express, NestJS), Databases and ORM (PostgreSQL, MongoDB, Redis, Prisma), Test automation (Playwright, Cypress, Selenium), API and performance (Postman, k6), Reporting (Allure, Jira), CI/CD (GitHub Actions, Docker, Kubernetes), Dev tools (Git, GitHub, VS Code)" />
 </p>
-
-### ✨ How I use AI
-
-- 🤖 **Claude / Claude Code** as a pair programmer: scaffolding code, reviewing changes and refactoring
-- 🧪 Drafting test cases and edge cases from requirements, then reviewing them by hand
-- 🐞 Speeding up debugging: reading logs, tracing failing tests and explaining root causes
 
 ---
 
