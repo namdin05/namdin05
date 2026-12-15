@@ -31,8 +31,8 @@
 ### 🔍 How I approach quality
 
 ```text
-  Unit  ──►  Integration / API  ──►  E2E / UI  ──►  CI quality gate
-  fast       contracts & data        user flows      every push, every PR
+Unit ─► API / Integration ─► E2E / UI ─► CI gate
+fast    contracts & data     user flows  every PR
 ```
 
 - **Shift-left**: tests are written alongside features, not after
