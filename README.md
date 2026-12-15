@@ -24,43 +24,10 @@ I'm an **SDET** studying Information Technology at **HCMUS** (University of Scie
 
 ---
 
-### 🔍 How I approach quality
-
-```text
-Unit ─► API / Integration ─► E2E / UI ─► CI gate
-fast    contracts & data     user flows  every PR
-```
-
-- **Shift-left**: tests are written alongside features, not after
-- **Automate the repeatable**, explore the risky by hand
-- **Readable tests** (Page Object, AAA pattern) that a teammate can maintain
-- **Clear bug reports**: steps, expected vs actual, evidence
-
----
-
 ### 🛠️ Tech Stack
 
 <p align="center">
   <img src="./assets/tech-stack.svg" width="100%" alt="Tech stack: Languages (TypeScript, JavaScript, Java, Python, C++, HTML, CSS), Frontend (React, Next.js, Tailwind CSS), Backend (Node.js, Express, NestJS), Databases and ORM (PostgreSQL, MongoDB, Redis, Prisma), Test automation (Playwright, Cypress, Selenium), API and performance (Postman, k6), Reporting (Allure, Jira), CI/CD (GitHub Actions, Docker, Kubernetes), Dev tools (Git, GitHub, VS Code)" />
-</p>
-
----
-
-### 📌 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/namdin05/Aquora">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=namdin05&repo=Aquora&bg_color=0D1117&title_color=38BDF8&icon_color=2563EB&text_color=C9D1D9&border_color=1E40AF" alt="Aquora" />
-  </a>
-  <a href="https://github.com/namdin05/Melodix">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=namdin05&repo=Melodix&bg_color=0D1117&title_color=38BDF8&icon_color=2563EB&text_color=C9D1D9&border_color=1E40AF" alt="Melodix" />
-  </a>
-  <a href="https://github.com/namdin05/scalable-backend">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=namdin05&repo=scalable-backend&bg_color=0D1117&title_color=38BDF8&icon_color=2563EB&text_color=C9D1D9&border_color=1E40AF" alt="scalable-backend" />
-  </a>
-  <a href="https://github.com/namdin05/PetCareX">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=namdin05&repo=PetCareX&bg_color=0D1117&title_color=38BDF8&icon_color=2563EB&text_color=C9D1D9&border_color=1E40AF" alt="PetCareX" />
-  </a>
 </p>
 
 ---
