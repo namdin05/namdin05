@@ -42,36 +42,64 @@ fast    contracts & data     user flows  every PR
 
 ---
 
-### 🧪 Testing & QA
+### 🛠️ Tech Stack
+
+<table>
+  <tr>
+    <td><b>💬 Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,java,go,cpp,html,css&theme=dark" height="40" alt="ts,js,java,go,cpp,html,css" /></td>
+  </tr>
+  <tr>
+    <td><b>🎨 Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react&theme=dark" height="40" alt="react" /></td>
+  </tr>
+  <tr>
+    <td><b>🧩 Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,spring&theme=dark" height="40" alt="nodejs,express,spring" /></td>
+  </tr>
+  <tr>
+    <td><b>🗄️ Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" height="40" alt="mysql,postgres,mongodb" /></td>
+  </tr>
+  <tr>
+    <td><b>🧪 Test frameworks</b></td>
+    <td><img src="https://skillicons.dev/icons?i=jest,vitest&theme=dark" height="40" alt="jest,vitest" /><br/><img src="https://img.shields.io/badge/JUnit5-1E40AF?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit5" /> <img src="https://img.shields.io/badge/TestNG-1E40AF?style=for-the-badge" alt="TestNG" /> <img src="https://img.shields.io/badge/REST%20Assured-1E40AF?style=for-the-badge" alt="REST Assured" /></td>
+  </tr>
+  <tr>
+    <td><b>🤖 Test automation</b></td>
+    <td><img src="https://skillicons.dev/icons?i=selenium,cypress&theme=dark" height="40" alt="selenium,cypress" /><br/><img src="https://img.shields.io/badge/Playwright-1E40AF?style=for-the-badge" alt="Playwright" /></td>
+  </tr>
+  <tr>
+    <td><b>📡 API &amp; performance testing</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postman&theme=dark" height="40" alt="postman" /><br/><img src="https://img.shields.io/badge/k6-1E40AF?style=for-the-badge&logo=k6&logoColor=white" alt="k6" /></td>
+  </tr>
+  <tr>
+    <td><b>📋 Test management &amp; reporting</b></td>
+    <td><img src="https://img.shields.io/badge/Jira-1E40AF?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" /> <img src="https://img.shields.io/badge/Allure%20Report-1E40AF?style=for-the-badge" alt="Allure Report" /></td>
+  </tr>
+  <tr>
+    <td><b>⚙️ CI/CD &amp; DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=githubactions,jenkins,docker,kubernetes&theme=dark" height="40" alt="githubactions,jenkins,docker,kubernetes" /></td>
+  </tr>
+  <tr>
+    <td><b>🧰 Dev tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" height="40" alt="git,github,vscode,linux" /></td>
+  </tr>
+  <tr>
+    <td><b>✨ AI tools</b></td>
+    <td><img src="https://img.shields.io/badge/Claude-1E40AF?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" /> <img src="https://img.shields.io/badge/Claude%20Code-1E40AF?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" /></td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=selenium,cypress,jest,vitest,postman&theme=dark" alt="testing tools" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Playwright-1E40AF?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
-  <img src="https://img.shields.io/badge/JUnit5-1E40AF?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit5" />
-  <img src="https://img.shields.io/badge/TestNG-1E40AF?style=for-the-badge&logo=testng&logoColor=white" alt="TestNG" />
-  <img src="https://img.shields.io/badge/REST%20Assured-1E40AF?style=for-the-badge&logo=java&logoColor=white" alt="REST%20Assured" />
-  <img src="https://img.shields.io/badge/k6-1E40AF?style=for-the-badge&logo=k6&logoColor=white" alt="k6" />
-  <img src="https://img.shields.io/badge/Allure%20Report-1E40AF?style=for-the-badge" alt="Allure%20Report" />
+  <sub>QA skills: manual testing · test case design · exploratory testing · regression · API testing · E2E automation · performance testing · bug tracking</sub>
 </p>
 
-<p align="center">
-  <sub>Manual testing · Test case design · Exploratory testing · Regression · API testing · E2E automation · Performance testing · Bug tracking (Jira)</sub>
-</p>
+### ✨ How I use AI
 
-### 💻 Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,java,go,cpp,html,css&theme=dark" alt="languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,react,spring,mysql,postgres,mongodb&theme=dark" alt="frameworks" />
-</p>
-
-### ⚙️ DevOps & CI/CD
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=githubactions,jenkins,docker,kubernetes,git,github,linux&theme=dark" alt="devops" />
-</p>
+- 🤖 **Claude / Claude Code** as a pair programmer: scaffolding code, reviewing changes and refactoring
+- 🧪 Drafting test cases and edge cases from requirements, then reviewing them by hand
+- 🐞 Speeding up debugging: reading logs, tracing failing tests and explaining root causes
 
 ---
 
