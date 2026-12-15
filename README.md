@@ -6,33 +6,71 @@
 <!-- Typing -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Developer;Full-stack+Web+%26+Backend;Building+Aquora+%E2%80%94+live+classroom+quizzes;Always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=SDET+%E2%80%94+Developer+%2B+QA;I+build+features+and+the+tests+that+guard+them;Automation+%C2%B7+API+%C2%B7+E2E+%C2%B7+CI%2FCD;Quality+is+a+feature%2C+not+a+phase+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=namdin05&style=flat-square&color=1E40AF&label=Profile+views" alt="profile views" />
   <a href="https://github.com/namdin05?tab=followers"><img src="https://img.shields.io/github/followers/namdin05?style=flat-square&color=2563EB&label=Followers" alt="followers" /></a>
-  <a href="https://github.com/namdin05?tab=repositories"><img src="https://img.shields.io/badge/Repos-10-38BDF8?style=flat-square" alt="repos" /></a>
+  <img src="https://img.shields.io/badge/Role-SDET-38BDF8?style=flat-square" alt="role" />
 </p>
 
 ---
 
 ### 🧑‍💻 About me
 
+- 🧪 **SDET**: I write production code *and* the automated tests that keep it reliable
 - 🎓 Studying Information Technology at **HCMUS** (University of Science, VNU-HCM)
-- 🌐 Building web apps and scalable backend services
-- 🔭 Currently working on **[Aquora](https://github.com/namdin05/Aquora)**: a quiz platform for classrooms
-- 🌱 Learning microservices, Kubernetes and cloud-native architecture
+- 🔭 Currently building **[Aquora](https://github.com/namdin05/Aquora)**, a classroom quiz platform, with test coverage from unit to E2E
+- 🤖 Focused on test automation, API testing and quality gates in CI/CD pipelines
+- 🌱 Learning performance testing and testing microservices on Kubernetes
 
 ---
 
-### 🛠️ Tech Stack
+### 🔍 How I approach quality
+
+```text
+  Unit  ──►  Integration / API  ──►  E2E / UI  ──►  CI quality gate
+  fast       contracts & data        user flows      every push, every PR
+```
+
+- **Shift-left**: tests are written alongside features, not after
+- **Automate the repeatable**, explore the risky by hand
+- **Readable tests** (Page Object, AAA pattern) that a teammate can maintain
+- **Clear bug reports**: steps, expected vs actual, evidence
+
+---
+
+### 🧪 Testing & QA
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=selenium,cypress,jest,vitest,postman&theme=dark" alt="testing tools" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Playwright-1E40AF?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/JUnit5-1E40AF?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit5" />
+  <img src="https://img.shields.io/badge/TestNG-1E40AF?style=for-the-badge&logo=testng&logoColor=white" alt="TestNG" />
+  <img src="https://img.shields.io/badge/REST%20Assured-1E40AF?style=for-the-badge&logo=java&logoColor=white" alt="REST%20Assured" />
+  <img src="https://img.shields.io/badge/k6-1E40AF?style=for-the-badge&logo=k6&logoColor=white" alt="k6" />
+  <img src="https://img.shields.io/badge/Allure%20Report-1E40AF?style=for-the-badge" alt="Allure%20Report" />
+</p>
+
+<p align="center">
+  <sub>Manual testing · Test case design · Exploratory testing · Regression · API testing · E2E automation · Performance testing · Bug tracking (Jira)</sub>
+</p>
+
+### 💻 Development
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,java,go,cpp,html,css&theme=dark" alt="languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,react,spring,mysql,postgres,mongodb&theme=dark" alt="frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,postman,vscode,linux&theme=dark" alt="tools" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,react,spring,mysql,postgres,mongodb&theme=dark" alt="frameworks" />
+</p>
+
+### ⚙️ DevOps & CI/CD
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=githubactions,jenkins,docker,kubernetes,git,github,linux&theme=dark" alt="devops" />
 </p>
 
 ---
@@ -70,7 +108,7 @@
 ---
 
 <p align="center">
-  <i>Thanks for stopping by! ⭐ Feel free to explore my repositories.</i>
+  <i>Thanks for stopping by! 🐞 If it can break, I want to know first.</i>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E40AF,100:0B1E3F&height=120&section=footer" width="100%" alt="footer" />
