@@ -45,7 +45,7 @@ fast    contracts & data     user flows  every PR
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="./assets/tech-stack.svg" width="100%" alt="Tech stack: Languages (TypeScript, JavaScript, Java, C++, HTML, CSS), Frontend (React, Next.js, Tailwind CSS), Backend (Node.js, Express, NestJS), Databases and ORM (PostgreSQL, MongoDB, Prisma), Test automation (Playwright, Cypress, Selenium), API and performance (Postman, k6), Reporting (Allure, Jira), CI/CD (GitHub Actions, Docker, Kubernetes), Dev tools (Git, GitHub, VS Code), AI tools (Claude, Claude Code)" />
+  <img src="./assets/tech-stack.svg" width="100%" alt="Tech stack: Languages (TypeScript, JavaScript, Java, C++, HTML, CSS), Frontend (React, Next.js, Tailwind CSS), Backend (Node.js, Express, NestJS), Databases and ORM (PostgreSQL, MongoDB, Redis, Prisma), Test automation (Playwright, Cypress, Selenium), API and performance (Postman, k6), Reporting (Allure, Jira), CI/CD (GitHub Actions, Docker, Kubernetes), Dev tools (Git, GitHub, VS Code), AI tools (Claude, Claude Code)" />
 </p>
 
 ### ✨ How I use AI
