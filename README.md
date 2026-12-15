@@ -13,7 +13,6 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=namdin05&style=flat-square&color=1E40AF&label=Profile+views" alt="profile views" />
   <a href="https://github.com/namdin05?tab=followers"><img src="https://img.shields.io/github/followers/namdin05?style=flat-square&color=2563EB&label=Followers" alt="followers" /></a>
-  <img src="https://img.shields.io/badge/Role-SDET-38BDF8?style=flat-square" alt="role" />
 </p>
 
 ---
