@@ -79,7 +79,7 @@ fast    contracts & data     user flows  every PR
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=namdin05&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=38BDF8&icon_color=2563EB&text_color=C9D1D9&border_color=1E40AF&rank_icon=github" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=namdin05&layout=compact&langs_count=8&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&border_color=1E40AF" alt="top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=namdin05&hide=go&layout=compact&langs_count=8&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&border_color=1E40AF" alt="top languages" />
 </p>
 
 <p align="center">
